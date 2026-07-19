@@ -1,0 +1,74 @@
+{
+"code": "CSCD71H3S",
+"faculty": "SCAR",
+"meetings": [
+{
+"createdAt": 1794783304,
+"delivery": "INPER",
+"enrollmentCap": 30,
+"enrollmentCapComplex": {
+"capChanges": [],
+"initialCap": 30
+},
+"enrollmentLogs": [
+0,
+0,
+0,
+0,
+0,
+0
+],
+"instructorLog": {
+"initialInstructors": [],
+"instructorChanges": [
+{
+"instructorsAfter": [
+{
+"firstName": "Qizhen",
+"lastName": "Zhang"
+}
+],
+"timing": 1795234398
+}
+]
+},
+"instructors": [
+{
+"firstName": "Qizhen",
+"lastName": "Zhang"
+}
+],
+"isCancelled": false,
+"meetingNumber": "LEC01"
+},
+{
+"createdAt": 1794783304,
+"delivery": "INPER",
+"enrollmentCap": 30,
+"enrollmentCapComplex": {
+"capChanges": [],
+"initialCap": 30
+},
+"enrollmentLogs": [
+0,
+0
+],
+"instructorLog": {
+"initialInstructors": [],
+"instructorChanges": []
+},
+"instructors": [],
+"isCancelled": false,
+"meetingNumber": "LEC02"
+}
+],
+"timeIntervals": [
+1794783303,
+1794783304,
+1795234398,
+1795274517,
+1795880326,
+1796135474
+],
+"title": "Topics in Computer Science"
+}

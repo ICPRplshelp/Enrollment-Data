@@ -1,0 +1,37 @@
+{
+"code": "CSCD72H3S",
+"faculty": "SCAR",
+"meetings": [
+{
+"createdAt": 1795234398,
+"delivery": "INPER",
+"enrollmentCap": 30,
+"enrollmentCapComplex": {
+"capChanges": [],
+"initialCap": 30
+},
+"enrollmentLogs": [
+0,
+0,
+0,
+0,
+12
+],
+"instructorLog": {
+"initialInstructors": [],
+"instructorChanges": []
+},
+"instructors": [],
+"isCancelled": false,
+"meetingNumber": "LEC01"
+}
+],
+"timeIntervals": [
+1795234397,
+1795234398,
+1795274517,
+1795880326,
+1796135474
+],
+"title": "Topics in the Theory of Computing"
+}

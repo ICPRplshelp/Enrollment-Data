@@ -1,0 +1,45 @@
+{
+"code": "PHL241H5S",
+"faculty": "ERIN",
+"meetings": [
+{
+"createdAt": 1793225469,
+"delivery": "INPER",
+"enrollmentCap": 80,
+"enrollmentCapComplex": {
+"capChanges": [],
+"initialCap": 80
+},
+"enrollmentLogs": [
+0,
+9,
+13,
+16,
+22,
+28,
+28,
+29,
+32
+],
+"instructorLog": {
+"initialInstructors": [],
+"instructorChanges": []
+},
+"instructors": [],
+"isCancelled": false,
+"meetingNumber": "LEC0101"
+}
+],
+"timeIntervals": [
+1793225468,
+1793225469,
+1793716466,
+1794265466,
+1794783304,
+1795234398,
+1795274517,
+1795880326,
+1796135474
+],
+"title": "Ethics of Artificial Intelligence"
+}
