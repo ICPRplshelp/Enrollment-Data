@@ -5,9 +5,14 @@
 {
 "createdAt": 1781442026,
 "delivery": "INPER",
-"enrollmentCap": 52,
+"enrollmentCap": 55,
 "enrollmentCapComplex": {
-"capChanges": [],
+"capChanges": [
+{
+"newCapacity": 55,
+"time": 1795880326
+}
+],
 "initialCap": 52
 },
 "enrollmentLogs": [
@@ -22,7 +27,37 @@
 52,
 52,
 53,
-53
+53,
+52,
+53,
+53,
+53,
+51,
+51,
+52,
+52,
+53,
+53,
+52,
+52,
+54,
+51,
+51,
+52,
+55,
+55,
+55,
+57,
+56,
+56,
+56,
+55,
+55,
+54,
+54,
+54,
+50,
+51
 ],
 "instructorLog": {
 "initialInstructors": [],
@@ -50,9 +85,14 @@
 {
 "createdAt": 1781442026,
 "delivery": "INPER",
-"enrollmentCap": 52,
+"enrollmentCap": 55,
 "enrollmentCapComplex": {
-"capChanges": [],
+"capChanges": [
+{
+"newCapacity": 55,
+"time": 1795880326
+}
+],
 "initialCap": 52
 },
 "enrollmentLogs": [
@@ -67,7 +107,37 @@
 54,
 54,
 53,
-53
+53,
+52,
+52,
+52,
+52,
+52,
+54,
+54,
+53,
+53,
+53,
+52,
+52,
+53,
+55,
+55,
+55,
+55,
+55,
+55,
+56,
+56,
+56,
+56,
+55,
+52,
+52,
+52,
+52,
+53,
+54
 ],
 "instructorLog": {
 "initialInstructors": [],
@@ -95,9 +165,14 @@
 {
 "createdAt": 1781442026,
 "delivery": "INPER",
-"enrollmentCap": 52,
+"enrollmentCap": 55,
 "enrollmentCapComplex": {
-"capChanges": [],
+"capChanges": [
+{
+"newCapacity": 55,
+"time": 1795880326
+}
+],
 "initialCap": 52
 },
 "enrollmentLogs": [
@@ -112,7 +187,37 @@
 34,
 34,
 35,
-36
+36,
+40,
+44,
+46,
+46,
+48,
+50,
+51,
+51,
+52,
+52,
+52,
+52,
+52,
+53,
+53,
+51,
+52,
+52,
+53,
+53,
+54,
+55,
+55,
+57,
+56,
+55,
+55,
+55,
+53,
+52
 ],
 "instructorLog": {
 "initialInstructors": [],
@@ -140,9 +245,14 @@
 {
 "createdAt": 1781442026,
 "delivery": "INPER",
-"enrollmentCap": 50,
+"enrollmentCap": 56,
 "enrollmentCapComplex": {
-"capChanges": [],
+"capChanges": [
+{
+"newCapacity": 56,
+"time": 1795880326
+}
+],
 "initialCap": 50
 },
 "enrollmentLogs": [
@@ -157,13 +267,67 @@
 35,
 35,
 36,
-36
+36,
+37,
+43,
+45,
+45,
+47,
+47,
+46,
+46,
+45,
+46,
+45,
+45,
+48,
+49,
+49,
+50,
+50,
+50,
+50,
+50,
+50,
+53,
+52,
+49,
+50,
+50,
+50,
+53,
+56,
+56
 ],
 "instructorLog": {
 "initialInstructors": [],
-"instructorChanges": []
+"instructorChanges": [
+{
+"instructorsAfter": [
+{
+"firstName": "Jacquelyn",
+"lastName": "Pless"
+}
+],
+"timing": 1794265466
 },
-"instructors": [],
+{
+"instructorsAfter": [
+{
+"firstName": "Brooklynn",
+"lastName": "Zhu"
+}
+],
+"timing": 1795234398
+}
+]
+},
+"instructors": [
+{
+"firstName": "Brooklynn",
+"lastName": "Zhu"
+}
+],
 "isCancelled": false,
 "meetingNumber": "LEC0401"
 },
@@ -176,6 +340,36 @@
 "initialCap": 0
 },
 "enrollmentLogs": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
 0,
 0,
 0,
@@ -200,9 +394,14 @@
 {
 "createdAt": 1781442026,
 "delivery": "INPER",
-"enrollmentCap": 47,
+"enrollmentCap": 58,
 "enrollmentCapComplex": {
-"capChanges": [],
+"capChanges": [
+{
+"newCapacity": 58,
+"time": 1795880326
+}
+],
 "initialCap": 47
 },
 "enrollmentLogs": [
@@ -217,13 +416,67 @@
 20,
 20,
 20,
-23
+23,
+24,
+25,
+25,
+25,
+26,
+25,
+26,
+25,
+22,
+21,
+22,
+21,
+21,
+24,
+24,
+25,
+27,
+28,
+29,
+31,
+33,
+39,
+39,
+42,
+46,
+47,
+47,
+49,
+48,
+45
 ],
 "instructorLog": {
 "initialInstructors": [],
-"instructorChanges": []
+"instructorChanges": [
+{
+"instructorsAfter": [
+{
+"firstName": "Jacquelyn",
+"lastName": "Pless"
+}
+],
+"timing": 1794265466
 },
-"instructors": [],
+{
+"instructorsAfter": [
+{
+"firstName": "Brooklynn",
+"lastName": "Zhu"
+}
+],
+"timing": 1795234398
+}
+]
+},
+"instructors": [
+{
+"firstName": "Brooklynn",
+"lastName": "Zhu"
+}
+],
 "isCancelled": false,
 "meetingNumber": "LEC0601"
 }
@@ -240,7 +493,37 @@
 1783952570,
 1783994610,
 1784234377,
-1784431933
+1784431933,
+1784439518,
+1784695665,
+1785194573,
+1785238576,
+1785689566,
+1786148704,
+1786729205,
+1787374227,
+1788312168,
+1788466516,
+1788626451,
+1788806912,
+1788900897,
+1789179152,
+1789313770,
+1789843675,
+1790202095,
+1790256194,
+1790642175,
+1791480811,
+1792068679,
+1793225469,
+1793716466,
+1794265466,
+1794783304,
+1795234398,
+1795274517,
+1795880326,
+1796135474,
+1796684772
 ],
 "title": "Strategic Management"
 }

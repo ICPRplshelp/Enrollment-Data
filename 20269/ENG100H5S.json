@@ -22,13 +22,58 @@
 38,
 38,
 100,
-100
+100,
+101,
+102,
+103,
+103,
+104,
+102,
+100,
+99,
+104,
+101,
+103,
+107,
+107,
+106,
+106,
+112,
+116,
+116,
+116,
+118,
+115,
+117,
+118,
+119,
+118,
+112,
+112,
+109,
+109,
+109
 ],
 "instructorLog": {
 "initialInstructors": [],
-"instructorChanges": []
+"instructorChanges": [
+{
+"instructorsAfter": [
+{
+"firstName": "Carson",
+"lastName": "Hammond"
+}
+],
+"timing": 1795880326
+}
+]
 },
-"instructors": [],
+"instructors": [
+{
+"firstName": "Carson",
+"lastName": "Hammond"
+}
+],
 "isCancelled": false,
 "meetingNumber": "LEC0101"
 },
@@ -52,13 +97,58 @@
 46,
 47,
 123,
-126
+126,
+128,
+127,
+127,
+127,
+126,
+114,
+106,
+107,
+107,
+103,
+104,
+109,
+109,
+107,
+107,
+114,
+119,
+118,
+116,
+118,
+120,
+119,
+119,
+121,
+121,
+108,
+108,
+108,
+115,
+115
 ],
 "instructorLog": {
 "initialInstructors": [],
-"instructorChanges": []
+"instructorChanges": [
+{
+"instructorsAfter": [
+{
+"firstName": "Sarah",
+"lastName": "Howden"
+}
+],
+"timing": 1795880326
+}
+]
 },
-"instructors": [],
+"instructors": [
+{
+"firstName": "Sarah",
+"lastName": "Howden"
+}
+],
 "isCancelled": false,
 "meetingNumber": "LEC0102"
 },
@@ -82,7 +172,37 @@
 11,
 11,
 80,
-81
+81,
+96,
+100,
+100,
+100,
+100,
+100,
+99,
+101,
+102,
+101,
+100,
+103,
+104,
+101,
+101,
+100,
+100,
+100,
+101,
+102,
+100,
+100,
+100,
+100,
+99,
+102,
+102,
+101,
+101,
+100
 ],
 "instructorLog": {
 "initialInstructors": [],
@@ -127,7 +247,117 @@
 0,
 0,
 0,
-0
+0,
+0,
+0,
+0,
+0,
+10,
+48,
+71,
+91,
+105,
+102,
+105,
+106,
+107,
+106,
+106,
+111,
+117,
+121,
+119,
+121,
+119,
+120,
+119,
+123,
+118,
+114,
+114,
+110,
+109,
+111
+],
+"instructorLog": {
+"initialInstructors": [],
+"instructorChanges": [
+{
+"instructorsAfter": [
+{
+"firstName": "Raji",
+"lastName": "Soni"
+}
+],
+"timing": 1795880326
+}
+]
+},
+"instructors": [
+{
+"firstName": "Raji",
+"lastName": "Soni"
+}
+],
+"isCancelled": false,
+"meetingNumber": "LEC0104"
+},
+{
+"createdAt": 1795234398,
+"delivery": "SYNC",
+"enrollmentCap": 70,
+"enrollmentCapComplex": {
+"capChanges": [
+{
+"newCapacity": 70,
+"time": 1796684772
+}
+],
+"initialCap": 50
+},
+"enrollmentLogs": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+25,
+25,
+56,
+59,
+76
 ],
 "instructorLog": {
 "initialInstructors": [],
@@ -135,7 +365,7 @@
 },
 "instructors": [],
 "isCancelled": false,
-"meetingNumber": "LEC0104"
+"meetingNumber": "LEC0105"
 }
 ],
 "timeIntervals": [
@@ -150,7 +380,37 @@
 1783952570,
 1783994610,
 1784234377,
-1784431933
+1784431933,
+1784439518,
+1784695665,
+1785194573,
+1785238576,
+1785689566,
+1786148704,
+1786729205,
+1787374227,
+1788312168,
+1788466516,
+1788626451,
+1788806912,
+1788900897,
+1789179152,
+1789313770,
+1789843675,
+1790202095,
+1790256194,
+1790642175,
+1791480811,
+1792068679,
+1793225469,
+1793716466,
+1794265466,
+1794783304,
+1795234398,
+1795274517,
+1795880326,
+1796135474,
+1796684772
 ],
 "title": "Effective Writing"
 }

@@ -1,0 +1,39 @@
+{
+"code": "PHL277H1S",
+"faculty": "ARTSC",
+"meetings": [
+{
+"createdAt": 1795234398,
+"delivery": "INPER",
+"enrollmentCap": 100,
+"enrollmentCapComplex": {
+"capChanges": [],
+"initialCap": 100
+},
+"enrollmentLogs": [
+0,
+5,
+5,
+11,
+14,
+15
+],
+"instructorLog": {
+"initialInstructors": [],
+"instructorChanges": []
+},
+"instructors": [],
+"isCancelled": false,
+"meetingNumber": "LEC0101"
+}
+],
+"timeIntervals": [
+1795234397,
+1795234398,
+1795274517,
+1795880326,
+1796135474,
+1796684772
+],
+"title": "Ethics and Data"
+}

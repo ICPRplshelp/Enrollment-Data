@@ -1,0 +1,71 @@
+{
+"code": "WGS335H1S",
+"faculty": "ARTSC",
+"meetings": [
+{
+"createdAt": 1791480811,
+"delivery": "SYNC",
+"enrollmentCap": 40,
+"enrollmentCapComplex": {
+"capChanges": [
+{
+"newCapacity": 40,
+"time": 1796684772
+}
+],
+"initialCap": 30
+},
+"enrollmentLogs": [
+0,
+18,
+24,
+33,
+36,
+33,
+35,
+38,
+38,
+43,
+40,
+41
+],
+"instructorLog": {
+"initialInstructors": [],
+"instructorChanges": [
+{
+"instructorsAfter": [
+{
+"firstName": "Judith",
+"lastName": "Taylor"
+}
+],
+"timing": 1791480811
+}
+]
+},
+"instructors": [
+{
+"firstName": "Judith",
+"lastName": "Taylor"
+}
+],
+"isCancelled": false,
+"meetingNumber": "LEC5101"
+}
+],
+"timeIntervals": [
+1791480810,
+1791480811,
+1792068679,
+1793225469,
+1793716466,
+1794265466,
+1794783304,
+1795234398,
+1795274517,
+1795880326,
+1796135474,
+1796684772
+],
+"title": "Special Topic in Women and Gender Studies"
+}

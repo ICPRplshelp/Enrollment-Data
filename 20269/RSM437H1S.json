@@ -5,12 +5,16 @@
 {
 "createdAt": 1781442026,
 "delivery": "INPER",
-"enrollmentCap": 55,
+"enrollmentCap": 58,
 "enrollmentCapComplex": {
 "capChanges": [
 {
 "newCapacity": 55,
 "time": 1784431933
+},
+{
+"newCapacity": 58,
+"time": 1795880326
 }
 ],
 "initialCap": 47
@@ -27,7 +31,37 @@
 57,
 57,
 57,
-57
+57,
+56,
+55,
+54,
+54,
+55,
+55,
+56,
+56,
+55,
+55,
+55,
+56,
+57,
+58,
+58,
+58,
+60,
+60,
+60,
+59,
+59,
+60,
+60,
+59,
+58,
+59,
+59,
+57,
+58,
+60
 ],
 "instructorLog": {
 "initialInstructors": [],
@@ -55,12 +89,16 @@
 {
 "createdAt": 1781442026,
 "delivery": "INPER",
-"enrollmentCap": 55,
+"enrollmentCap": 58,
 "enrollmentCapComplex": {
 "capChanges": [
 {
 "newCapacity": 55,
 "time": 1784431933
+},
+{
+"newCapacity": 58,
+"time": 1795880326
 }
 ],
 "initialCap": 47
@@ -77,6 +115,36 @@
 59,
 59,
 59,
+57,
+56,
+56,
+56,
+56,
+56,
+55,
+55,
+55,
+54,
+55,
+55,
+55,
+58,
+58,
+58,
+58,
+59,
+59,
+58,
+57,
+58,
+59,
+59,
+58,
+58,
+56,
+56,
+55,
+56,
 57
 ],
 "instructorLog": {
@@ -105,12 +173,16 @@
 {
 "createdAt": 1781442026,
 "delivery": "INPER",
-"enrollmentCap": 55,
+"enrollmentCap": 58,
 "enrollmentCapComplex": {
 "capChanges": [
 {
 "newCapacity": 55,
 "time": 1784431933
+},
+{
+"newCapacity": 58,
+"time": 1795880326
 }
 ],
 "initialCap": 47
@@ -127,7 +199,37 @@
 47,
 47,
 48,
-48
+48,
+48,
+51,
+52,
+52,
+54,
+53,
+51,
+53,
+55,
+55,
+55,
+55,
+55,
+55,
+55,
+55,
+55,
+55,
+55,
+55,
+55,
+55,
+55,
+55,
+55,
+56,
+56,
+55,
+55,
+58
 ],
 "instructorLog": {
 "initialInstructors": [],
@@ -155,12 +257,16 @@
 {
 "createdAt": 1781442026,
 "delivery": "INPER",
-"enrollmentCap": 55,
+"enrollmentCap": 58,
 "enrollmentCapComplex": {
 "capChanges": [
 {
 "newCapacity": 55,
 "time": 1784431933
+},
+{
+"newCapacity": 58,
+"time": 1795880326
 }
 ],
 "initialCap": 47
@@ -177,7 +283,37 @@
 57,
 57,
 57,
-57
+57,
+57,
+56,
+57,
+57,
+57,
+57,
+57,
+57,
+56,
+56,
+56,
+57,
+56,
+58,
+58,
+57,
+59,
+59,
+58,
+58,
+58,
+57,
+57,
+59,
+59,
+58,
+58,
+57,
+56,
+59
 ],
 "instructorLog": {
 "initialInstructors": [],
@@ -205,12 +341,16 @@
 {
 "createdAt": 1781442026,
 "delivery": "INPER",
-"enrollmentCap": 55,
+"enrollmentCap": 58,
 "enrollmentCapComplex": {
 "capChanges": [
 {
 "newCapacity": 55,
 "time": 1784431933
+},
+{
+"newCapacity": 58,
+"time": 1795880326
 }
 ],
 "initialCap": 47
@@ -227,7 +367,37 @@
 32,
 32,
 32,
-34
+34,
+37,
+40,
+39,
+39,
+37,
+40,
+41,
+42,
+41,
+42,
+42,
+43,
+46,
+45,
+45,
+45,
+47,
+47,
+47,
+49,
+50,
+54,
+53,
+51,
+55,
+54,
+54,
+54,
+53,
+50
 ],
 "instructorLog": {
 "initialInstructors": [],
@@ -255,12 +425,16 @@
 {
 "createdAt": 1781442026,
 "delivery": "INPER",
-"enrollmentCap": 55,
+"enrollmentCap": 58,
 "enrollmentCapComplex": {
 "capChanges": [
 {
 "newCapacity": 55,
 "time": 1784431933
+},
+{
+"newCapacity": 58,
+"time": 1795880326
 }
 ],
 "initialCap": 47
@@ -277,7 +451,37 @@
 59,
 59,
 58,
-58
+58,
+58,
+57,
+58,
+58,
+58,
+56,
+56,
+56,
+56,
+57,
+57,
+57,
+58,
+59,
+59,
+59,
+60,
+60,
+59,
+59,
+59,
+58,
+58,
+57,
+57,
+57,
+57,
+55,
+56,
+54
 ],
 "instructorLog": {
 "initialInstructors": [],
@@ -315,7 +519,37 @@
 1783952570,
 1783994610,
 1784234377,
-1784431933
+1784431933,
+1784439518,
+1784695665,
+1785194573,
+1785238576,
+1785689566,
+1786148704,
+1786729205,
+1787374227,
+1788312168,
+1788466516,
+1788626451,
+1788806912,
+1788900897,
+1789179152,
+1789313770,
+1789843675,
+1790202095,
+1790256194,
+1790642175,
+1791480811,
+1792068679,
+1793225469,
+1793716466,
+1794265466,
+1794783304,
+1795234398,
+1795274517,
+1795880326,
+1796135474,
+1796684772
 ],
 "title": "International Finance"
 }

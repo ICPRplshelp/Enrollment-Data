@@ -5,9 +5,18 @@
 {
 "createdAt": 1781442026,
 "delivery": "INPER",
-"enrollmentCap": 180,
+"enrollmentCap": 100,
 "enrollmentCapComplex": {
-"capChanges": [],
+"capChanges": [
+{
+"newCapacity": 90,
+"time": 1788312168
+},
+{
+"newCapacity": 100,
+"time": 1789843675
+}
+],
 "initialCap": 180
 },
 "enrollmentLogs": [
@@ -22,7 +31,37 @@
 27,
 38,
 44,
-44
+44,
+52,
+53,
+55,
+55,
+62,
+64,
+66,
+69,
+72,
+74,
+77,
+76,
+79,
+90,
+90,
+92,
+94,
+94,
+90,
+89,
+86,
+85,
+84,
+83,
+81,
+81,
+81,
+81,
+81,
+81
 ],
 "instructorLog": {
 "initialInstructors": [],
@@ -35,6 +74,40 @@
 }
 ],
 "timing": 1781442026
+},
+{
+"instructorsAfter": [
+{
+"firstName": "Brian",
+"lastName": "Baigrie"
+},
+{
+"firstName": "Denis",
+"lastName": "Walsh"
+}
+],
+"timing": 1794783304
+},
+{
+"instructorsAfter": [
+{
+"firstName": "Brian",
+"lastName": "Baigrie"
+},
+{
+"firstName": "Denis",
+"lastName": "Walsh"
+},
+{
+"firstName": "Cory",
+"lastName": "Lewis"
+},
+{
+"firstName": "Miguel",
+"lastName": "Ohnesorge"
+}
+],
+"timing": 1795234398
 }
 ]
 },
@@ -42,6 +115,18 @@
 {
 "firstName": "Brian",
 "lastName": "Baigrie"
+},
+{
+"firstName": "Denis",
+"lastName": "Walsh"
+},
+{
+"firstName": "Cory",
+"lastName": "Lewis"
+},
+{
+"firstName": "Miguel",
+"lastName": "Ohnesorge"
 }
 ],
 "isCancelled": false,
@@ -60,7 +145,37 @@
 1783952570,
 1783994610,
 1784234377,
-1784431933
+1784431933,
+1784439518,
+1784695665,
+1785194573,
+1785238576,
+1785689566,
+1786148704,
+1786729205,
+1787374227,
+1788312168,
+1788466516,
+1788626451,
+1788806912,
+1788900897,
+1789179152,
+1789313770,
+1789843675,
+1790202095,
+1790256194,
+1790642175,
+1791480811,
+1792068679,
+1793225469,
+1793716466,
+1794265466,
+1794783304,
+1795234398,
+1795274517,
+1795880326,
+1796135474,
+1796684772
 ],
 "title": "Introductory Philosophy of Science"
 }
